@@ -41,6 +41,7 @@ body {
 
 .post-title {
     font-weight: 800;
+    font-size: 16px;
 }
 
 .post-title:hover {
@@ -56,6 +57,11 @@ body {
 .author-info {
     display: flex;
     align-items: center;
+}
+
+.author-info img {
+    width: 45px !important;
+    height: auto;
 }
 
 .author-name {
